@@ -37,6 +37,8 @@ The spreadsheet is scanned from CellStart (inclusive), downwards, till an empty 
 
 ## Properties for ValuesSource=='Generator'
 
+[[value-series-gen.files/Generator.png]]
+
 ### Count
 
 Sets the number of values to generate. If GeneratorMode is SpanStep, Count is read-only and determined from other properties.
