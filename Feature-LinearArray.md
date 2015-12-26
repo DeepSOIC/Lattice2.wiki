@@ -65,7 +65,7 @@ Values can be typed in directly, sourced from a spreadsheed, or (default) genera
 Generator is set up with its own set of properties, the most important of them are Count, SpanStart, SpanEnd, Step. Since these four are interrelated, those which can be edited and those computed are set up with GeneratorMode property:
 * SpanN: fit Count placement into SpanStart-SpanEnd. Step is computed (read-only).
 * StepN (default): make Count placement spaced by Step, starting from SpanStart. SpanEnd is computed (read-only).
-* SpanStep: fill SpanStart-SpanEnd interval with placement spaced by Step. Count is computed (read-only).
+* SpanStep: fill SpanStart-SpanEnd interval with placements spaced by Step. Count is computed (read-only).
 * Random: put Count placements into SpanStart-SpanEnd interval, randomly. Step is ignored.
 
 # GUI Command (toolbar button)
