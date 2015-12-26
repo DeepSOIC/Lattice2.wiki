@@ -18,7 +18,7 @@ If PlacementChoice is Custom, setting the property to true will invert the place
 
 ### Offset
 
-This property acts like offset value in sketch orientation dialog. This property is only active if PlacementChoice is not none.
+This property acts like offset value in sketch orientation dialog. This property is only active if PlacementChoice is not Custom.
 
 ### PlacementChoice
 
