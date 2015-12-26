@@ -28,6 +28,9 @@ This property lets one to choose a standard placement. Available options are:
 * XZ Plane. X axis along global X axis; Y axis along global Z axis, Z axis opposite to global Y axis (assuming FlipZ and Invert are False).
 * YZ Plane. X axis along global Y axis; Y axis along global Z axis, Z axis along global X axis (assuming FlipZ and Invert are False).
 
+### ([[common properties|Feature BaseFeature]])
+(click the title)
+
 # GUI Command (toolbar button)
 [[feat-placement.files/SinglePlacementToolbar.png]]
 
