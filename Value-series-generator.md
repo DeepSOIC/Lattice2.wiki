@@ -63,3 +63,14 @@ Count, SpanStart, SpanEnd and Step are not independent. They are constrained by 
 * SpanStep: fill SpanStart-SpanEnd interval with values spaced by Step. Count is computed (read-only).
 * Random: put Count random values into SpanStart-SpanEnd interval. Step is irrelevant (ignored).
 
+### SpanStart, SpanEnd
+
+The interval to put values into. If EndInclusive is false, the value equal to SpanEnd will not be included into Values and Count.
+
+In case of Exponential distribution, SpanStart and SpanEnd nust be non-zero and of the same sign.
+
+If GeneratorMode is StepN, SpanEnd is read-only (computed from others)
+
+### Step
+
+Difference between adjacent values. If distribution is Exponential, Step is the natural logarithm of ratio of adjacent values. Step can be negative.
