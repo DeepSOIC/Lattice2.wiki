@@ -30,6 +30,7 @@ This property lets one to choose a standard placement. Available options are:
 
 # GUI Command (toolbar button)
 [[feat-placement.files/SinglePlacementToolbar.png]]
+
 There are five commands under a drop-down toolbar button. The first four commands create the feature with PlacementChoice property preset to corresponding value.
 
 The last command, Single Placement: linked to shape, creates a different feature - ArrayFromShape - preset to make a single placement out of selected object. See [[Feature ArrayFromShape]] for info on setting up the feature after creating it.
