@@ -1,6 +1,6 @@
-i# Feature (document object)
+# Feature (document object)
 
-Creates a new linear array of placements. The array can be linked to a straight edge.
+LinearArray feature makes a linear array of placements. The array can be linked to a straight edge.
 
 ## Properties
 
