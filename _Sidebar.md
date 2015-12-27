@@ -1,0 +1,35 @@
+### Lattice2 documentation pages
+[[Readme|Home]]
+
+[[Introduction to Lattice workbench]]
+
+Feature documentation<br>
++ (common pieces)<br>
+-- [[Common properties of placement features|Feature BaseFeature]]<br>
+-- [[Common properties of array generators|Value series generator]]<br>
++ (features)<br>
+-- [[Single Placement|Feature Placement]]<br>
+-- [[Linear Array|Feature LinearArray]]<br>
+-- [[Polar Array|Feature PolarArray]]<br>
+-- [[Array From Shape|Feature ArrayFromShape]]<br>
+-- [[Invert placements|Feature Invert]]<br>
+-- [[Join Arrays|Feature JoinArrays]]<br>
+-- [[Array Filter|Feature ArrayFilter]]<br>
+-- [[Project Array|Feature ProjectArray]]<br>
+-- [[Resample Array|Feature Resample]]<br>
+-- [[Populate With Copies|Feature PopulateCopies]]<br>
+-- [[Populate With Children|Feature PopulateChildren]]<br>
+-- [[Downgrade|Feature Downgrade]]<br>
+-- [[Make Compound|Feature MakeCompound]]<br>
+-- [[Compound Filter|Feature CompoundFilter]]<br>
+-- [[Fuse Compound|Feature FuseCompound]]<br>
+-- [[Bounding Box|Feature BoundBox]]<br>
+-- [[Shape String|Feature ShapeString]]<br>
+-- [[ParaSeries|Feature ParaSeries]]<br>
++ (tools)<br>
+-- [[Explode Array|Tool ExplodeArray]]<br>
+-- [[Explode Compound|Tool ExplodeCompound]]<br>
+-- [[Inspect tool|Tool Inspect]]<br>
+-- [[Substitute Object|Tool SubstituteObject]]<br>
+-- [[Recompute controlling tools]]<br>
+
