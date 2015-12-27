@@ -53,6 +53,13 @@ Generator is set up with its own set of properties, the most important of them a
 * SpanStep: fill SpanStart-SpanEnd interval with values spaced by Step. Count is computed (read-only).
 * Random: put Count values into SpanStart-SpanEnd interval, randomly. Step is ignored.
 
+### ([[common properties|Feature BaseFeature]])
+(click the title)
+
+Note: ParaSeries is a bit special, when it outputs an array of placements. Because of that, MarkerSize propety and other properties common to Lattice tools that involve placements, don't work in ParaSeries.
+
+If you [[explode-compound|Tool Explode]] the resulting array of placements, you can extract the subarrays. This trick is a temporary solution; potentially, later, arrays will support internal hierarchy. Now, this strick with explde-compound only works for splitting arrays made with ParaSeries.
+
 # GUI Command (toolbar button)
 [[feat-paraseries.files/ParaSeriesToolbar.png]]
 

@@ -57,6 +57,9 @@ Generator is set up with its own set of properties, the most important of them a
 
 If you set the angle span to be not 360 degrees, consider switching on EndInclusive property. Otherwise, the last placement under an angle equal to SpanEnd is omitted.
 
+### ([[common properties|Feature BaseFeature]])
+(click the title)
+
 # GUI Command (toolbar button)
 [[feat-polararray.files/PolarArrayToolbar.png]]
 

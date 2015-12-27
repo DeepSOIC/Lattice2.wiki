@@ -68,6 +68,9 @@ Generator is set up with its own set of properties, the most important of them a
 * SpanStep: fill SpanStart-SpanEnd interval with placements spaced by Step. Count is computed (read-only).
 * Random: put Count placements into SpanStart-SpanEnd interval, randomly. Step is ignored.
 
+### ([[common properties|Feature BaseFeature]])
+(click the title)
+
 # GUI Command (toolbar button)
 [[feat-linarray.files/LinearArrayToolbar.png]]
 
