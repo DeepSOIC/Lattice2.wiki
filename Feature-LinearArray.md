@@ -6,7 +6,7 @@ LinearArray feature makes a linear array of placements. The array can be linked 
 
 ### Dir
 
-Vector setting the direction of axis, along which the array is constructed. Together with Dir property, this property sets the axis of the array.
+Vector setting the direction of axis, along which the array is constructed. Together with Point property, this property sets the axis of the array.
 
 If DirIsDriven is True, and Link is set, Dir is read-only and controlled by the linked edge.
 
