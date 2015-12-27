@@ -62,3 +62,5 @@ Select the ParaSeries object, and modify some properties to make it function:
 * specify ParameterRef; it is empty by default, and if left empty, ParaSeries will fail.
 * Type in some values into Values property, or set up a generator. If Values are empty, ParaSeries will fail.
 * Change Recomputing property. It is 'Disabled' by default.
+
+Once you got ParaSeries to compute, you'll probably get a all the shapes in one place. The shapes are packed into a compound. You can [[explode|Tool Explode]] the compound to get each shape as a separate object, or you can arrange the shapes into a pattern using other Lattice tools, the last action being [[PopulateChildren|Feature PopulateChildren]].
