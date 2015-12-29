@@ -28,7 +28,7 @@ Link to a placement or to array of placements, that specify where to put copies 
 
 'Referencing' property sets, how to override the origin. 
 
-* `Origin`: no modifications. Transform the Object by placements in the array ('PlacementsTo'), thinking that the origin of the object is at global origin.
+* `Origin`: no modifications. Transform the Object by placements in the array ('PlacementsTo'). This is equivalent to supplying a trivial placement (the global origin) as PlacementFrom.
 * `First item`: the first placement of the array ('PlacementsTo') is treated as the origin of the object. As a result, the first copy is placed exactly where the original 'Object' is. This setting is a natural way of building an array (pattern) based on array of placements.
 * `Last item`: like `First item`, but the last placement of the array is used as the origin.
 * `Use PlacementsFrom`: reference placements (origins) are explicitly specified by 'PlacementsFrom' link. The result is an object being moved by the same movement that will get PlacementFrom coincide with PlacementTo.
@@ -45,7 +45,7 @@ There are three commands for creating PopulateCopies feature. The commands diffe
 
 ## "Populate with copies"
 
-Select the object to be copied, and the placement/array of placements. The object is copied to a new location. The new location is so that, from the point of view of the coied object, the placement is exactly where, from the point of view of the object, the global origin is. See 'Referencing' property documentation for more explanation. 'Referencing' is set to `Origin` by this command.
+Select the object to be copied, and the placement/array of placements. The object is copied to a new location. The new location is so that, from the point of view of the copied object, the placement is exactly where, from the point of view of the object, the global origin is. See 'Referencing' property documentation for more explanation. 'Referencing' is set to `Origin` by this command.
 
 Object can also be an array of placements. The order of selection is what is used to differentiate them in this case: the thing selected first is the object to be copied, and the thing selected second - where to put the copies.
 
