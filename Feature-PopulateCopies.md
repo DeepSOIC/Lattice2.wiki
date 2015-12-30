@@ -45,20 +45,20 @@ There are three commands for creating PopulateCopies feature. The commands diffe
 
 ## "Populate with copies"
 
-Select the object to be copied, and the placement/array of placements. The object is copied to a new location. The new location is so that, from the point of view of the copied object, the placement is exactly where, from the point of view of the object, the global origin is. See 'Referencing' property documentation for more explanation. 'Referencing' is set to `Origin` by this command.
+Select an object to be copied, and a placement/array of placements. The object is copied to a new location. The new location is so that, from the point of view of the copied object, the placement is exactly where, from the point of view of the object, the global origin is. See 'Referencing' property documentation for more explanation. 'Referencing' is set to `Origin` by this command.
 
 Object can also be an array of placements. The order of selection is what is used to differentiate them in this case: the thing selected first is the object to be copied, and the thing selected second - where to put the copies.
 
 ## "Populate with copies: build array"
 
-Select the object to be copied, and the array of placements. The copies of the object are arranged to follow the pattern of placements; the array of shapes mad will always include the original object, and the corresponding placement of the array is the first one. See 'Referencing' property documentation for more explanation. 'Referencing' is set to `First item` by this command.
+Select an object to be copied, and an array of placements. The copies of the object are arranged to follow the pattern of placements; the array of shapes made will always include the original object, and the corresponding placement of the array is the first one. See 'Referencing' property documentation for more explanation. 'Referencing' is set to `First item` by this command.
 
 Object can also be an array of placements. The order of selection is what is used to differentiate them in this case: the thing selected first is the object to be copied, and the thing selected second - where to put the copies.
 
-Array of placement can be a singl placement; however, since the first (and in this case, the only) placement is treated as reference, the result will be just the object where it used to be, not moved anywhere.
+Array of placement can be a single placement; however, since the first (and in this case, the only) placement is treated as reference, the result will be just the object where it used to be, not moved anywhere.
 
 ## "Moved object"
 
-Select the object to be moved, the placement/array of placements to move FROM, and a placement/array to move TO (order of selection matters). The object is moved by the same move that makes the placement FROM match the placement TO. See 'Referencing' property documentation for more explanation. 'Referencing' is set to `Use PlacementsFrom` by this command.
+Select an object to be moved, a placement/array of placements to move FROM, and a placement/array to move TO (order of selection matters). The object is moved by the same move that makes the placement FROM match the placement TO. See 'Referencing' property documentation for more explanation. 'Referencing' is set to `Use PlacementsFrom` by this command.
 
 Placements FROM must be either a single placement, or an array of a size equal to that of TO.
