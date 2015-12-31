@@ -1,6 +1,6 @@
 # Feature (document object)
 
-PolarArray feature makes a polar array of placements (ircular arrangement). The array can be linked to a straight edge to serve as an axis, or to a circular edge to serve as a guide.
+PolarArray feature makes a polar array of placements (circular arrangement). The array can be linked to a straight edge to serve as an axis, or to a circular edge to serve as a guide.
 
 ## Properties
 
