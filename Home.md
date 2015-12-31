@@ -25,6 +25,8 @@ Let's have a glance over the most important capabilities that the workbench adds
 
 * parametric explode commands allow extraction of specific elements of arrays, without losing parametric relation to the original. 
 
+* ParaSeries feature allows to generate a series of parts with some parameter varied over a list of values.
+
 # Why Lattice2, not just Lattice?
 Lattice2 was created at the moment when breaking changes needed to be made, but there were a few things made with Lattice. So, it was decided to keep the workbench in that time's state indefinitely as version 1.0, and start development of a new version.
 
@@ -40,7 +42,10 @@ The goal was to be able to have both Lattice v1 and v2 in a single FreeCAD insta
 
 * Lattice workbench can now be imported from Py console all at once, like that: `import Lattice2`
 
+* ParaSeries feature was added, which can create a series of parts by changing some parameter of the model.
+
 # Download/install
+
 repository: https://github.com/DeepSOIC/Lattice2
 
 Installation: download zip, unpack the contents into a "Lattice2" folder created in \Path\to\FreeCAD\Mod, restart FreeCAD. Lattice2 workbench was also packaged to Launchpad in the Ubuntu FreeCAD Community PPA. 
@@ -49,7 +54,16 @@ Lattice2 WB requires FreeCAD no less than v0.16.5155 (only available as developm
 
 The workbench is OS independent, it should work on any system FreeCAD can be run on. If you find that it doesn't - that is a bug. Please make an issue.
 
+# Getting Help
+
+If you need help on something specific, you can ask a question on [FreeCAD forum](http://forum.freecadweb.org/index.php) (there is no Lattice forum yet...). You can also ask me directly.
+
+If you have found a bug, report it [here, in Github's issue tracker for Lattice2](https://github.com/DeepSOIC/Lattice2/issues). You can also post ideas for new features there.
+
+If you have fixed a bug, or implemented a new feature you think suits the workbench, or whatever - feel free to make a pull-request here on github.
+
 # License
+
 Lattice workbench is licenced under LGPL V2, just like FreeCAD. For more info, see copying.lib file in the repository.
 
 # Status
