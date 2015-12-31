@@ -2,7 +2,7 @@
 
 PopulateChildren feature, like [[PopulateCopies|Feature PopulateCopies]], is used to build arrays of shapes from arrays of placements. However, unlike PopulateCopies, which makes copies of one object, PopulateChildren can arrange a set of shapes. 
 
-As the placements of an array are being populated, it enumerates children of a [[compound]]. So, it distributes the children of a compound to respective placements (correspondence is by order).
+As the placements of an array are being populated, it enumerates children of a [[compound|Glossary#compound]]. So, it distributes the children of a compound to respective placements (correspondence is by order).
 
 Although the feature can also be used with single placements, but in this case it becomes essentially equivalent to PopulateCopies.
 
