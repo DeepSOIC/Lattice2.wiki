@@ -16,6 +16,7 @@ Compounds can contain:
 * PartDesign features
 * Many of Draft objects: points, lines, beziers, etc
 * ...
+
 Compounds can not contain:
 * Meshes (unless they were converted to shapes)
 * Draft Dimensions and labels (but can contain ShapeStrings)
