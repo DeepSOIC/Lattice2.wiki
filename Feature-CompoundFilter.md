@@ -1,6 +1,6 @@
 # Feature (document object)
 
-CoompoundFilter feature reomves (and sometimes adds) children from a [[compound|Glossary#compound]], based on various criteria. It can extract children by their indexes, test children for collisions with stencil shape, and filter children based on their properties, such as length, area, volume.
+CoompoundFilter feature removes (and sometimes adds) children from a [[compound|Glossary#compound]], based on various criteria. It can extract children by their indexes, test children for collisions with stencil shape, and filter children based on their properties, such as length, area, volume.
 
 If there is only one child in the result, the output is the child. If there is more than one child to output, the output is a new compound.
 
@@ -51,7 +51,7 @@ MaxVal is calculated by following rules:
 
 Sets, which children to output, if 'FilterType' is `specific items`.
 
-'items' property is a string value. It is a list of index ranges, specified in Python notation, but without brackets. ranges can be chained with semicolon. For example:
+'items' property is a string value. It is a list of index ranges, specified in Python notation, but without brackets. Ranges can be chained with semicolon. For example:
 * `7:10` == take children of indexes 7, 8 and 9 (indexes are zero-based; range-to index is excluded). 
 * `1;2` == take children 1 and 2 (first range is child 1, second range is child 2, ranges joined by semicolon)
 * `0;-1`== take first children (index 0) and last one (index -1 means last child, -2 - one but last, and so on)
