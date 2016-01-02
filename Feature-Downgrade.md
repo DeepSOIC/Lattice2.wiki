@@ -1,6 +1,6 @@
 # Feature (document object)
 
-Downgrade feature extracts all subelemets of certain type from a shape. The extracted elements are packed into a [[compound|Glossary#compound]].
+Downgrade feature extracts all subelements of certain type from a shape. The extracted elements are packed into a [[compound|Glossary#compound]].
 
 Lattice Downgrade is different to Draft Downgrade in a few things:
 * Lattice Downgrade is parametric, while Draft Downgrade is not parametric.
@@ -20,13 +20,13 @@ Sets, what type of elements to extract.
 * `bypass`: output the shape intact.
 * `Leaves`: extracts all leaves of compounding tree. Effectively, removes compound nesting.
 * `CompSolids`: extracts all CompSolids from a shape. CompSolids compares to a solid like a wire compares to edge: CompSolid is a set of solids connected by sharing faces. CompSolids are barely supported by FreeCAD. They can be made by revolving or extruding shells.
-* `Solids`: extracts all solids (cn be used to break apart CompSolids).
+* `Solids`: extracts all solids (can be used to break apart CompSolids).
 * `Shells`: extracts all shells (sets of faces connected by sharing edges).
 * `OpenWires`: for all shells, extracts edges that are not shared. This can be used to find holes in shells, and then patch them.
 * `Faces`: extracts all faces.
 * `Wires`: extracts all wires (sets of edges connected by sharing vertices).
 * `Edges`: extracts all edges.
-* `Vertices`: extracts all verties.
+* `Vertices`: extracts all vertices.
 The elements extracted are put into a compound.
 
 # GUI Command (toolbar button)
