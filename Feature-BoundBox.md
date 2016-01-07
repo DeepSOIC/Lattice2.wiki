@@ -47,6 +47,18 @@ Allows to sale bounding box with respect to its center. 'ScaleFactor' is the sca
 
 Scaling is applied before padding (see 'Padding' property).
 
+### Center (read-only)
+
+Coordinates of center of bounding box, in local coordinates of BoundBox's Placement property (typically, equivalent to global). That is, global coordinates of center of bouding of 'ShapeLink'. 
+
+This property is active only if only one bounding box is made by the feature.
+
+### Size (read-only)
+
+Extents of bounding box (X extents, Y extents, Z extents, in the space the bounding box is computed for). That is, the diagonal vector of the bounding box (if 'OrientMode' is `global`).
+
+This property is active only if only one bounding box is made by the feature.
+
 # GUI Command (toolbar button)
 
 There are 2 bounding box commands: for whole object, and for children. They are different in that they set different values to 'CompoundTraversal' property; otherwise, they behave the same.
