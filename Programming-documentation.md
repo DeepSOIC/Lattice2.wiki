@@ -4,6 +4,7 @@ Arrays of placements have shape, and the actual array is stored inside the shape
 The array's shape is a compound of shapes. The kind of shapes does not matter, but they must not be another compound (because Lattice automatically traverses nesting when reading out the placements).
 
 Placements are stored to and extracted from compound children's Placement attributes. That is, to create a shape to be read out by Lattice:
+
 1. Prepare the shapes
 2. Set shapes' Placement properties
 3. `Part.makeCompound(shapes)`
