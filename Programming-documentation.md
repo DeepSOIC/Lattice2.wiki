@@ -42,3 +42,12 @@ It is important to not override some of the methods of LatticeBaseFeature. If yo
 * if you override onChanged, make sure to call the original onChanged (otherwise, automatic coloring of arrays will stop working)
 
 All these rules apply to document object's proxy. As for ViewProvider, LatticeBaseFeature currently provides almost no special functionality, so it can be replaced completely.
+
+# Document object creation and recomputing: lattice2Executer.py
+Lattice2 creates new documentObjects in a manner a little bit different from most other FreeCAD features.
+
+First difference is recomputing policy. After creating a document object, only the new object is recomputed, not the whole document. This is done via lattice2Executer.py, which calls Proxy's execute() method. 
+
+Executer also provides a tool to pop up error messages and warnings to user when the feature is first recomputed. For that to work, the feature's execute()/derivedExecute() should use lattice2Executer.warning() to issue warnings. No special actions are needed for errors other than raising an exception, because these are caught by lattice2Executer and displayed as a pop-up.
+
+lattice2Executer.warning() displays a message only if lattice2Executer.globalIsCreatingLatticeFeature global variable is set to true. If a message is displayed, the user has two buttons to click: 'continue', which simply lets the code execute further, of 'abort'. If user clicks 'abort', lattice2Common.CancelError() exception is raised, which is to terminate the command. You should catch that exception and undo the creation of the feature (the convenient way to do so is FreeCAD.ActiveDocument.abortTransaction()) 
