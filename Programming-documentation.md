@@ -30,3 +30,15 @@ Lattice doesn't expose a rich API, because it is mostly a collection of features
 * lattice2GeomUtils.py contains a routine to construct FreeCAD.Rotation by aligning axed to directions supplied as vectors. This is used extensively inside Lattice itself.
 * lattice2CompoundExplorer.py has an iterator object for recursively traversing nested compounds.
 * lattice2InterpolatorUtil.py is a hack around Part.BSplineCurve, that allows to BSpline-interpolate an f(x)-style functions. It is used by Resample feature.
+
+# Brief guide to creating your own Lattice feature
+It is assumed that you are interested in creating a feature that can output an array of placements.
+
+It is a good idea to derive your feature from LatticeBaseFeature (declared in lattice2BaseFeature.py). It provides quite a bit of functionality out of the box, such as the ability to select markers, exposing the placement as Placement property, etc.
+
+It is important to not override some of the methods of LatticeBaseFeature. If you do, the basic functionality of LatticeBaseFeature will be broken, and the whole point of deriving from it will be gone. The methods to NOT override are:
+* instead of `__init__`, define `derivedInit`.
+* instead of `execute`, define `derivedExecute`. derivedExecute can return the list of placements (which will automatically switch 'isLattice' to 'On' if it is in auto mode), or None (which will switch the feature to become generic shape).
+* if you override onChanged, make sure to call the original onChanged (otherwise, automatic coloring of arrays will stop working)
+
+All these rules apply to document object's proxy. As for ViewProvider, LatticeBaseFeature currently provides almost no special functionality, so it can be replaced completely.
