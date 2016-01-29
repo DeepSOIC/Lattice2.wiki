@@ -33,4 +33,6 @@ Feature documentation<br>
 -- [[Substitute Object|Tool SubstituteObject]]<br>
 -- [[Recompute controlling tools]]<br>
 
+[[Programming documentation]]
+
 [[Glossary]]
