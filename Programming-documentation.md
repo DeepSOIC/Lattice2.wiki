@@ -27,7 +27,7 @@ This identification way provides easy compatibility between Lattice v1 and Latti
 The whole Lattice2 workbench can be imported by `import Lattice2`. This is not particularly useful at the moment, because Lattice2 doesn't run on GUI-less FreeCAD (although that might be changed - drop me a message if you are interested in that).
 
 Lattice doesn't expose a rich API, because it is mostly a collection of features, most having relatively simple code. Nevertheless, there are a few modules that might come in handy, for example:
-* lattice2GeomUtils.py contains a routine to construct FreeCAD.Rotation by aligning axed to directions supplied as vectors. This is used extensively inside Lattice itself.
+* lattice2GeomUtils.py contains a routine to construct FreeCAD.Rotation by aligning axes to directions supplied as vectors. This is used extensively inside Lattice itself.
 * lattice2CompoundExplorer.py has an iterator object for recursively traversing nested compounds.
 * lattice2InterpolatorUtil.py is a hack around Part.BSplineCurve, that allows to BSpline-interpolate an f(x)-style functions. It is used by Resample feature.
 
