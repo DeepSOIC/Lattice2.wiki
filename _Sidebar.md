@@ -27,11 +27,13 @@ Feature documentation<br>
 -- [[Bounding Box|Feature BoundBox]]<br>
 -- [[Shape String|Feature ShapeString]]<br>
 -- [[ParaSeries|Feature ParaSeries]]<br>
+-- [[Shape info feature|Feature ShapeInfo]]<br>
 + (tools)<br>
 -- [[Explode Array|Tool ExplodeArray]]<br>
 -- [[Explode Compound|Tool ExplodeCompound]]<br>
 -- [[Inspect tool|Tool Inspect]]<br>
 -- [[Substitute Object|Tool SubstituteObject]]<br>
+-- [[Expose links to subelements|Tool ExposeLinkSubs]]<br>
 -- [[Recompute controlling tools]]<br>
 
 [[Programming documentation]]
