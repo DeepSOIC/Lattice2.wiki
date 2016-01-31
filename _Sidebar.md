@@ -20,6 +20,7 @@ Feature documentation<br>
 -- [[Populate With Copies|Feature PopulateCopies]]<br>
 -- [[Populate With Children|Feature PopulateChildren]]<br>
 -- [[Downgrade|Feature Downgrade]]<br>
+-- [[SubLink|Feature SubLink]]<br>
 -- [[Make Compound|Feature MakeCompound]]<br>
 -- [[Compound Filter|Feature CompoundFilter]]<br>
 -- [[Fuse Compound|Feature FuseCompound]]<br>
