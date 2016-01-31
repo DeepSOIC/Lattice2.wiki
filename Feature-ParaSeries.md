@@ -26,6 +26,8 @@ Special cases and notable features:
 * You can't vary View properties (accessible through ViewObject). At the moment, ParaSeries doesn't work with visual objects.
 * Lengths of vector properties can be varied, like so: `Extrude.Dir.Length`.
 
+New since rev. 186: multiple parameter references are supported. Parameter references should be separated with semicolon `;`.
+
 ### ParameterType
 
 Sets the type of the parameter to vary. Values are converted to the ParameterType, before being written to the parameter. It is known, that it's impossible to write a float (real value) to an integer property. 
@@ -52,6 +54,8 @@ Generator is set up with its own set of properties, the most important of them a
 * StepN (default): make Count values spaced by Step, starting from SpanStart. SpanEnd is computed (read-only).
 * SpanStep: fill SpanStart-SpanEnd interval with values spaced by Step. Count is computed (read-only).
 * Random: put Count values into SpanStart-SpanEnd interval, randomly. Step is ignored.
+
+New since rev. 186: multiple parameters are supported. Values for respective parameters should be separated with semicolon `;`. Values can be missing; if so, the original value of the parameter is substituted.
 
 ### ([[common properties|Feature BaseFeature]])
 (click the title)
