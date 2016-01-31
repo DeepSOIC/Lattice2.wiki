@@ -65,6 +65,10 @@ Count, SpanStart, SpanEnd and Step are not independent. They are constrained by 
 * SpanStep: fill SpanStart-SpanEnd interval with values spaced by Step. Count is computed (read-only).
 * Random: put Count random values into SpanStart-SpanEnd interval. Step is irrelevant (ignored).
 
+### Offset
+
+Specifies additional offset to apply to all generated values. The value of 'Offset' is in fractions of 'Step'.
+
 ### SpanStart, SpanEnd
 
 The interval to put values into. If EndInclusive is false, the value equal to SpanEnd will not be included into Values and Count.
