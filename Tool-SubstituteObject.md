@@ -13,6 +13,7 @@ SubstituteObject can't subsubstitute some kinds of links:
 * links to subelements. There is something good about it, as long as subelement links keep referring to elements by their indexes: replacing an underlying object will likely cause breakage of these links.
 * links by expressions
 * (other links that are not listed in supported types, below)
+
 Supported link types:
 * Single whole-object links (App::PropertyLink)
 * Lists of links to whole objects (App::PropertyLinkList)
