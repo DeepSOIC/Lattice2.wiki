@@ -6,6 +6,7 @@ This is a gallery of screenshots of models made with help of Lattice workbench. 
 Lattice can use array of placements to arrange sets of strings. 
 
 Features used:
+
 * [[Linear Array|Feature LinearArray]], [[Polar Array|Feature PolarArray]] and [[Populate With Children|Feature PopulateChildren]] to generate a helical array of placements
 * [[Shape String|Feature ShapeString]] to generate the letters and populate them to the array.
 
@@ -14,6 +15,7 @@ Features used:
 This kind of arrangement is common to be found on various grilles.
 
 Features used:
+
 * [[Polar Array|Feature PolarArray]] as a template for ParaSeries. Expression is used to tie radius to number of elements.
 * [[ParaSeries|Feature ParaSeries]] for generating a set of circular arrays by varying parameters of the single polar array feature.
 
@@ -22,12 +24,14 @@ Features used:
 This was used to demonstrate an unsuccessful creation of a CompSolid in FreeCAD.
 
 Features used:
+
 * [[Downgrade|Feature Downgrade]] for converint a shape into a set of unbound faces (compound).
 * [[Linear Array|Feature LinearArray]] to define explosion pattern
 * [[Populate With Children|Feature PopulateChildren]] to move the faces apart
 * [[Populate With Copies|Feature PopulateCopies]] to generate the matching pattern of transparent whole objects, to assist identifying the faces.
 
 Tutorial:
+
 1. Lattice Downgrade your object to faces.
 2. Create Linear array of placements 
 3. Increase the 'Count' property if the array to match or exceed the number of faces.
@@ -41,6 +45,7 @@ Tutorial:
 Bounding boxes are useful to get robust links for attaching sketches. Note that even though they are displayed in wireframe mode by default, they are solids.
 
 Features used:
+
 * [[Downgrade|Feature Downgrade]] for splitting object into faces
 * [[Bounding Box|Feature BoundBox]] for generating bounding boxes
 
