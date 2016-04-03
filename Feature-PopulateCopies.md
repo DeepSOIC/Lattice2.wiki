@@ -4,6 +4,17 @@ PopulateCopies feature is used to build arrays of shapes from arrays of placemen
 
 The feature can also be used with single placements. Also, it can be set up in a manner to move object from one placement to another, which can be used to make assemblies by attaching objects with mating ports defined as Lattice Placements.
 
+### inputs
+(list order follows selection order)
+
+* 'Object': a shape, or a placement/array
+* 'PlacementsFrom'(optional): a placement/array
+* 'PlacementsTo': a placement/array
+
+### output
+'Shape': If 'Object' is a shape, output is a compound of copies of 'Object' (or moved copy of shape - if PlacementTo is a single placement).<br>
+If 'Object' is placement/array, the output is also a placement/array.
+
 ## Properties
 
 ### Object
@@ -11,6 +22,15 @@ The feature can also be used with single placements. Also, it can be set up in a
 Link to object which is to be moved/copied.
 
 Object types supported so far are geometric objects that have shape (but not meshes - only OCC geometry), and Lattice Placements/arrays of placements.
+
+### OutputCompounding
+This property was introduced for backward compatibility. It sets, if the feature should wrap an object being copied/moved into a compound, if there's only one copy to create.
+
+* `(autosettle)`: temporary value, that should switch to automatically guessed value upon recompute.
+* `always`: always wraps output shape into a compound
+* `only if many`: output shape is of the same type as 'Object', if there is only one placement in 'PlacementsTo'. Otherwise, the output is a compound of copies.
+
+This property is only active if 'Object' is a shape. If 'Object' is a placement/array, this property is ignored.
 
 ### PlacementsFrom
 
