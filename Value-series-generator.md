@@ -67,7 +67,7 @@ Count, SpanStart, SpanEnd and Step are not independent. They are constrained by 
 
 ### Offset
 
-Specifies additional offset to apply to all generated values. The value of 'Offset' is in fractions of 'Step'.
+Specifies additional offset to apply to all generated values. The value of 'Offset' is in fractions of 'Step'. Offset is applied after 'Alignment'.
 
 ### SpanStart, SpanEnd
 
@@ -75,8 +75,20 @@ The interval to put values into. If EndInclusive is false, the value equal to Sp
 
 In case of Exponential distribution, SpanStart and SpanEnd nust be non-zero and of the same sign.
 
-If GeneratorMode is StepN, SpanEnd is read-only (computed from others)
+If GeneratorMode is StepN, SpanEnd only affects alignment.
 
 ### Step
 
 Difference between adjacent values. If distribution is Exponential, Step is the natural logarithm of ratio of adjacent values. Step can be negative.
+
+### Alignment
+
+(new since rev. 233)
+
+'Alignment' property sets, how to arrange values within span. This is a kind of post-processing step.
+* `Low`: default. Values start at SpanStart.
+* `Middle`: Values are shifted to be in the middle of span.
+* `High`: Values are shifted to make last value math SpanEnd.
+* `Mirrored`: For each value, an opposite (negated) value is inserted immediately after it (except if the value is zero - zero is not duplicated). This causes the number of values to increase, and not match 'Count'. This mode is aimed at making positive-negative scale bars.
+
+[[value-series-gen.files/Alignment.png]]
