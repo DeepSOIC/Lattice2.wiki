@@ -89,6 +89,7 @@ Difference between adjacent values. If distribution is Exponential, Step is the 
 * `Low`: default. Values start at SpanStart.
 * `Middle`: Values are shifted to be in the middle of span.
 * `High`: Values are shifted to make last value math SpanEnd.
+* `Justify`: Step is increased to make the array fill Span completely (this effectively changes `StepN` into `SpanN`; the mode is intended to make values fit into the interval nicely in `SpanStep` mode)
 * `Mirrored`: For each value, an opposite (negated) value is inserted immediately after it (except if the value is zero - zero is not duplicated). This causes the number of values to increase, and not match 'Count'. This mode is aimed at making positive-negative scale bars.
 
 [[value-series-gen.files/Alignment.png]]
