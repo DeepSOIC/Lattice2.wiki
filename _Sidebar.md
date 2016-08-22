@@ -1,6 +1,8 @@
 ### Lattice2 documentation pages
 [[Readme|Home]]
 
+[[Blog]]
+
 [[Gallery]]
 
 [[Introduction to Lattice workbench]]
