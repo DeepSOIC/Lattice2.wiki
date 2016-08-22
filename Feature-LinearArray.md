@@ -19,11 +19,11 @@ If true, and Link is set, Dir is controlled by the linked edge. If false, Dir ca
 ### DrivenProperty
 
 This property allows to set, what parameter of the array is made equal to the length of linked edge.
-* None
-* Span: SpanEnd is made equal to (SpanStart + length)
-* SpanStart: SpanStart is made equal to length.
-* SpanEnd: SpanEnd is made equal to length.
-* Step: Step is made equal to length.
+* `None`
+* `Span` (default): 'SpanEnd' is made equal to ('SpanStart' + length)
+* `SpanStart`: SpanStart is made equal to length.
+* `SpanEnd`: SpanEnd is made equal to length.
+* `Step`: Step is made equal to length.
 
 ### Link, LinkSubelement
 
