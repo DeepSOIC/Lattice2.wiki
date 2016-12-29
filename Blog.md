@@ -1,6 +1,16 @@
 Hi! This is blog. Here, I'm posting interesting things, feature announcements, and whatever about Lattice.
 ##
 
+## Attached placement updated
+
+December 29, 2016
+
+Recently, Attached Placement feature of Lattice was broken, because attachment was ported to use the new Extension architecture. Today, I fixed it, so Attached Placement now works in both old and new FC v0.17. However, the files made with FC older than v0.17.9177 won't work in v0.17.9177+. So, I strongly advise you to update to most recent v0.17, if you are using one already.
+
+Lattice in FC v0.16 should not be affected, since Attached Placement feature doesn't work there at all.
+
+PS. Merry christmas, and Happy New Year!
+
 ## New feature: Alignment property of arrays
 
 August 22, 2016.
