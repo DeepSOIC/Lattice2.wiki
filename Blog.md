@@ -1,6 +1,19 @@
 Hi! This is blog. Here, I'm posting interesting things, feature announcements, and whatever about Lattice.
 ##
 
+## Working on new feature: Subsequencing
+
+January 5, 2017
+
+I called it Subsequencing. Say we have a link to an element in an array (compound). Subsequencing it means extracting all the elements like the one selected, from all children of the array.
+
+For example, we have a sketch with a few polylines. Subsequencing Vertex1 will yield starting vertex of every wire (because Vertex1 of compound happens to be Vertex1 of first child, and every Vertex1 of each child form the subsequence).
+[[feat-sublink-array.files/sublink array demo.png]]
+
+Currently, subsequencing is implemented for SubLink tool and for Attached Placement. This is happening in a separate branch, [MultiSublink](https://github.com/DeepSOIC/Lattice2/tree/MultiSublink). As soon as I'm happy with the code, I will merge the branch into master Lattice.
+
+There is a plan to make a derivative of ParaSeries, built around subsequencing.
+
 ## Attached placement updated
 
 December 29, 2016
