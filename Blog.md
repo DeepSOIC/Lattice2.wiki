@@ -1,6 +1,13 @@
 Hi! This is blog. Here, I'm posting interesting things, feature announcements, and whatever about Lattice.
 ##
 
+## Lattice2 supports Py3
+
+November 26, 2017
+
+Lattice2 was ported to support Python3. Thanks to @loooo and @wwmayer for their help!
+
+
 ## Working on new feature: Subsequencing
 
 January 5, 2017
