@@ -13,6 +13,8 @@ Feature documentation<br>
 -- [[Common properties of array generators|Value series generator]]<br>
 + (features)<br>
 -- [[Single Placement|Feature Placement]]<br>
+-- [[Attached Placement|Feature AttachedPlacement]]<br>
+-- [[Array an attached Placement|Feature AttachedPlacementSubsequence]]<br>
 -- [[Linear Array|Feature LinearArray]]<br>
 -- [[Polar Array|Feature PolarArray]]<br>
 -- [[Array From Shape|Feature ArrayFromShape]]<br>
@@ -23,14 +25,17 @@ Feature documentation<br>
 -- [[Resample Array|Feature Resample]]<br>
 -- [[Populate With Copies|Feature PopulateCopies]]<br>
 -- [[Populate With Children|Feature PopulateChildren]]<br>
+-- [[Mirror|Feature Mirror]]<br>
 -- [[Downgrade|Feature Downgrade]]<br>
 -- [[SubLink|Feature SubLink]]<br>
+-- [[Subsequence|Feature Subsequence]]<br>
 -- [[Make Compound|Feature MakeCompound]]<br>
 -- [[Compound Filter|Feature CompoundFilter]]<br>
 -- [[Fuse Compound|Feature FuseCompound]]<br>
 -- [[Bounding Box|Feature BoundBox]]<br>
 -- [[Shape String|Feature ShapeString]]<br>
 -- [[ParaSeries|Feature ParaSeries]]<br>
+-- [[TopoSeries|Feature TopoSeries]]<br>
 -- [[Shape info feature|Feature ShapeInfo]]<br>
 + (tools)<br>
 -- [[Explode Array|Tool ExplodeArray]]<br>
