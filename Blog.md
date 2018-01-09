@@ -1,6 +1,19 @@
 Hi! This is blog. Here, I'm posting interesting things, feature announcements, and whatever about Lattice.
 ##
 
+## New feature: Mirror
+
+January 9, 2018
+
+This new feature is like Part Mirror, but much more capable. Compared to Part Mirror, Lattice2's Mirror can use other geometry as the mirroring origin. And it also supports mirroring Lattice Placements and arrays.
+
+It also supports more than just mirroring. Mirroring is reversing one coordinate. Lattice Mirror suports reversing any number of coordinates (e.g. you can flip all three coordinates, resulting in an inverted object). The coordinate axis system can be a global one, or taken from a Lattice Placement, or from a plane, edge or vertex of any shape.
+
+[[feat-mirror.files/sublink array demo.png]]
+
+On this picture, the text was mirrored using the highlighted edge as mirror. The one hanging in the air has FlipX + FlipY switched on, which results in a 180 rotation around the line. The one on the other side of the box has FlipZ turned on, which results in a reflection against line's plane of symmetry.
+
+
 ## Lattice2 supports Py3
 
 November 26, 2017
