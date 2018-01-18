@@ -7,7 +7,7 @@ January 9, 2018
 
 This new feature is like Part Mirror, but much more capable. Compared to Part Mirror, Lattice2's Mirror can use other geometry as the mirroring origin. And it also supports mirroring Lattice Placements and arrays.
 
-It also supports more than just mirroring. Mirroring is reversing one coordinate. Lattice Mirror suports reversing any number of coordinates (e.g. you can flip all three coordinates, resulting in an inverted object). The coordinate axis system can be a global one, or taken from a Lattice Placement, or from a plane, edge or vertex of any shape.
+It also supports more than just mirroring. Mirroring is reversing one coordinate. Lattice Mirror supports reversing any number of coordinates (e.g. you can flip all three coordinates, resulting in an inverted object). The coordinate axis system can be a global one, or taken from a Lattice Placement, or from a plane, edge or vertex of any shape.
 
 [[feat-mirror.files/mirror-demo.png]]
 
