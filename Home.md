@@ -9,6 +9,10 @@ Additionally, the workbench features a few general-purpose tools, such as parame
 
 One of the big design goals of the workbench is being as parametric as possible.
 
+# Getting started
+
+Follow through [[Basic Tutorial]]
+
 # Highlights
 First, take a look at [[Gallery of screenshots|Gallery]].
 
