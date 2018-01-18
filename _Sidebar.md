@@ -1,6 +1,8 @@
 ### Lattice2 documentation pages
 [[Readme|Home]]
 
+[[Basic Tutorial]]
+
 [[Blog]]
 
 [[Gallery]]
