@@ -40,7 +40,7 @@ After step 5, the shape of the cube was taken from global coordinate system. Aft
 
 We can supply an external reference placement, let&#39;s do that now. So, delete all the Populate features to free up some space, and let&#39;s try it.
 
-7. Select top face of the cube, and pick   [[icons-png/Lattice2_AttachablePlacement]] Attached Placement from toolbar.
+7. Select top face of the cube, and pick   [[icons-png/Lattice2_AttachablePlacement.png]] Attached Placement from toolbar.
 
 Attachment dialog opens. Select attachment mode &quot;Inertial CS&quot;, click OK.
 
