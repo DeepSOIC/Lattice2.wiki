@@ -30,7 +30,7 @@ Each plane represents a placement. Plane&#39;s back T-joint vertex is the origin
 
 In tree, you should see &quot;Populate PolarArray with Cube&quot; object, which contains all the cubes of the array. The shape of that object is a compound of solids. You can always check the shape structure with Lattice Inspect tool.
 
-6. Often, you would want a polar array in Draft workbench style – where one of the copies matches the original. To do that, select the cube, the array, and pick   [[icons-png/Lattice2_PopulateCopies_Array.png]] **Populate With Copies: build array** on toolbar.
+6. Often, you would want a polar array in Draft workbench style â€“ where one of the copies matches the original. To do that, select the cube, the array, and pick   [[icons-png/Lattice2_PopulateCopies_Array.png]] **Populate With Copies: build array** on toolbar.
 
 > now you have an array where one copy of the cube matches with the original, the result usually seen in Draft workbench.
 
@@ -40,7 +40,7 @@ After step 5, the shape of the cube was taken from global coordinate system. Aft
 
 We can supply an external reference placement, let&#39;s do that now. So, delete all the Populate features to free up some space, and let&#39;s try it.
 
-7. Select top face of the cube, and pick   [[icons-png/Lattice2_AttachablePlacement]] Attached Placement from toolbar.
+7. Select top face of the cube, and pick   [[icons-png/Lattice2_AttachablePlacement.png]] Attached Placement from toolbar.
 
 Attachment dialog opens. Select attachment mode &quot;Inertial CS&quot;, click OK.
 
