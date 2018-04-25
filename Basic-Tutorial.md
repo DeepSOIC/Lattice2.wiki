@@ -12,7 +12,7 @@ Requires Lattice2 on FreeCAD v0.17. Steps 1-6 should work on FC v0.16, too.
 
 3. Switch to Lattice workbench. Make sure nothing is selected, and click   [[icons-png/Lattice2_PolarArray.png]] **Polar array** on toolbar.
 
-> an array of paper planes appears
+-> an array of paper planes appears
 
 [[basic-tutorial.files/tutorial1step3.png]]
 
@@ -24,7 +24,7 @@ Each plane represents a placement. Plane&#39;s back T-joint vertex is the origin
 
 5. Select the cube, the array, and pick   [[icons-png/Lattice2_PopulateCopies_Normal.png]]Populate With Copies on toolbar (first variant in dropdown).
 
-> the cube is now replicated at each placement of the array. None of them matches the original, because each placement in the array has nonzero translation component.
+-> the cube is now replicated at each placement of the array. None of them matches the original, because each placement in the array has nonzero translation component.
 
 [[basic-tutorial.files/tutorial1step5.png]]
 
@@ -32,7 +32,7 @@ In tree, you should see &quot;Populate PolarArray with Cube&quot; object, which 
 
 6. Often, you would want a polar array in Draft workbench style – where one of the copies matches the original. To do that, select the cube, the array, and pick   [[icons-png/Lattice2_PopulateCopies_Array.png]] **Populate With Copies: build array** on toolbar.
 
-> now you have an array where one copy of the cube matches with the original, the result usually seen in Draft workbench.
+-> now you have an array where one copy of the cube matches with the original, the result usually seen in Draft workbench.
 
 [[basic-tutorial.files/tutorial1step6.png]]
 
@@ -44,7 +44,7 @@ We can supply an external reference placement, let&#39;s do that now. So, delete
 
 Attachment dialog opens. Select attachment mode &quot;Inertial CS&quot;, click OK.
 
-> a paper plane is attached to the middle of the cube&#39;s face. It is quite small (1mm). You can make it bigger by adjusting &quot;Marker Size&quot; property of the placement.
+-> a paper plane is attached to the middle of the cube&#39;s face. It is quite small (1mm). You can make it bigger by adjusting &quot;Marker Size&quot; property of the placement.
 
 [[basic-tutorial.files/tutorial1step7.png]]
 
