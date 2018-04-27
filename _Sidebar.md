@@ -1,7 +1,8 @@
 ### Lattice2 documentation pages
 [[Readme|Home]]
 
-[[Basic Tutorial]]
+[[Basic Tutorial]]<br>
+[[Intermediate tutorial: a cogset for bike|Cogset Tutorial]]
 
 [[Blog]]
 
