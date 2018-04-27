@@ -29,7 +29,8 @@ Assign an alias to the cell that holds the number of teeth: '''n\_teeth'''.
 It is recommended to keep teeth count low here.
 
 
-2. Create a Lattice Polar Array<br>
+2. Create a Lattice Polar Array
+
  [[icons-png/Lattice2_PolarArray_New.png]]
 
 Set 'Count' property to match spreadsheet's n\_teeth, by making an expression "Spreadsheet.n\_teeth"
@@ -50,7 +51,8 @@ Note how in this sketch, I used solver to figure out the gear radius from angle 
 
 The blue circles represent chain rollers. Green outline is the tooth. Even though I used a lot of "bad" constraints that are prone to flipping, the sketch seems to be robust enough.
 
-4. Select the sketch, the array, and apply Lattice2 "Populate with copies: build array"<br>
+4. Select the sketch, the array, and apply Lattice2 "Populate with copies: build array"
+
  [[icons-png/Lattice2_PopulateCopies_Array.png]]
 
 You should see a gear. However, the gear is not connected yet, so we can't extrude it into a solid. To verify, select it, and invoke Lattice2 Inspect.
@@ -71,7 +73,8 @@ We want a single wire of the whole gear.
 
 While saving at this point isn't necessary, Paraseries tool (which we are about to use) is known to crash FreeCAD quite easily.
 
-8. Select Extrude, and invoke ParaSeries<br>
+8. Select Extrude, and invoke ParaSeries
+
  [[icons-png/Lattice2_ParaSeries.png]]
 
 An error message will pop up, telling you that the new Paraseries object is disabled. That's OK, click Continue.
@@ -90,7 +93,8 @@ An error message will pop up, telling you that the new Paraseries object is disa
 
 Now, if you are familiar with Lattice "Explode Compound" tool, it might be tempting to explode Paraseries, and move the gears apart manually. But let's do it in a more parametric way, keeping it all compounded.
 
-10. Make sure mothing is selected, and make "Linear Array: n \* Step"<br>
+10. Make sure mothing is selected, and make "Linear Array: n \* Step"
+
  [[icons-png/Lattice2_LinearArray_New.png]]
 
 Set it up:
