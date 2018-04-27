@@ -81,7 +81,7 @@ An error message will pop up, telling you that the new Paraseries object is disa
 
 9. Set up Paraseries object:
 
-- in 'ParameterRef' property, type in '''Spreadsheet.n\_teeth'''. That's the value on our project that we want to vary.
+- in 'ParameterRef' property, type in `Spreadsheet.n\_teeth`. That's the value on our project that we want to vary.
 
 - in Values property, click the "…" button. And enter list of values, one value on a line. This is the list of teeth count for each sprocket of the cogset.
 
