@@ -22,7 +22,7 @@ First we model a single parametric sprocket. Then we generate all sprockets with
 
 1. Create a spreadsheet. Add some values to control the sprocket we are about to construct.
 
-Assign an alias to the cell that holds the number of teeth: '''n\_teeth'''.
+Assign an alias to the cell that holds the number of teeth: `n_teeth`.
 
 [[cogset-tutorial.files/01 spreadsheet.png]]
 
