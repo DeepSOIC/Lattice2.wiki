@@ -48,7 +48,9 @@ Use any PartDesign tools, no limitations now.
 
 4. Create a sketch for making an array of placements
 
-Draw an L shape for each occurence of the latch. Make sure to draw the L-shapes in a consistent direction and chirality (for example, start with line parallel to the latch, in ccw direction, and finish with a line setting the direction of latch). Use sketcher's Clone/Array tools to your advantage.
+Draw an L shape for each occurence of the latch. Make sure to draw the L-shapes in a consistent direction and chirality 
+(for example, start with line parallel to the latch, in CW direction, and finish with a line setting the direction of latch). 
+Use sketcher's Clone/Array tools to your advantage.
 
  [[pdpattern-tutorial.files/04-sketch-for-placements.png]]
 
@@ -104,3 +106,12 @@ Lattice Pattern generally has the same restrictions as PartDesign Patterns do. H
 * Lattice Pattern can copy features from other bodies, and whole bodies worth of features (as shown in this tutorial).
 
 Lattice Pattern has a few more properties that alter its behavior, not mentioned in this tutorial. It alows to invert signs of features, for example.
+
+Reference placements are required when using features from other bodies. Reference placement must be in the same body as the features to copy. Target placements must be in the active body.
+
+To create a placement or array of placements in a Body, you must activate the body beforehand. 
+You won't be able to drag a placement/array into a body if it was created in the root. 
+You can drag a placement/array across bodies, only if the placement/array was originally created in a body.
+
+You can also copy placements and arrays across body boundaries with PartDesign Shapebinder tool (make sure to copy the whole thing). Placements/arrays are also recognized by Lattice behind Part-o-Magic Ghost. 
+
