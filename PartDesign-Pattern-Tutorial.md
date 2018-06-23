@@ -12,7 +12,7 @@ Complexity: intermediate
 
 Requires: FreeCAD v0.17 or later, Lattice2 add-on installed
 
-## Overview.
+## Overview
 
 We create an irregular array of latches in a PartDesign Body, with latch modeled as another body.
 
@@ -22,7 +22,7 @@ We create an irregular array of latches in a PartDesign Body, with latch modeled
 
 Let's create a latch optimized for injection molding. It has a hole in base plate, to simplify the mold.
 
-[[01-model-a-latch.png]]
+[[pdpattern-tutorial.files/01-model-a-latch.png]]
 
 Do it however you like. But:
 * baseplate (not part of the latch) must be the first feature of the body
