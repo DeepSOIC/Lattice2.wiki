@@ -1,16 +1,21 @@
 ### Lattice2 documentation pages
 [[Readme|Home]]
 
-[[Basic Tutorial]]<br>
-[[Intermediate tutorial: a cogset for bike|Cogset Tutorial]]
-
 [[Blog]]
 
 [[Gallery]]
 
 [[Introduction to Lattice workbench]]
 
-Feature documentation<br>
+#### Tutorials
+
+[[Basic Tutorial]]<br>
+[[Lattice2 in PartDesign tutorial|PartDesign Pattern Tutorial]]<br>
+[[Intermediate tutorial: a cogset for bike|Cogset Tutorial]]
+
+
+####Feature documentation
+
 + (common pieces)<br>
 -- [[Common properties of placement features|Feature BaseFeature]]<br>
 -- [[Common properties of array generators|Value series generator]]<br>
@@ -29,6 +34,7 @@ Feature documentation<br>
 -- [[Populate With Copies|Feature PopulateCopies]]<br>
 -- [[Populate With Children|Feature PopulateChildren]]<br>
 -- [[Mirror|Feature Mirror]]<br>
+-- [[PartDesign Pattern|Feature PartDesignPattern]]<br>
 -- [[Downgrade|Feature Downgrade]]<br>
 -- [[SubLink|Feature SubLink]]<br>
 -- [[Subsequence|Feature Subsequence]]<br>
