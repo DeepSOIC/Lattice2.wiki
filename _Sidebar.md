@@ -14,7 +14,7 @@
 [[Intermediate tutorial: a cogset for bike|Cogset Tutorial]]
 
 
-####Feature documentation
+#### Feature documentation
 
 + (common pieces)<br>
 -- [[Common properties of placement features|Feature BaseFeature]]<br>
