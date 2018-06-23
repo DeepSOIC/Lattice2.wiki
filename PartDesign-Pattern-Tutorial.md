@@ -32,8 +32,8 @@ Do it however you like. But:
 
 2. Attach a reference placement
 
-Use Attached Placement to create one:
-[[icons-png/Lattice2_AttachablePlacement.png]]
+Use Attached Placement to create one:<br>
+[[icons-png/Lattice2_AttachablePlacement.png]]<br>
 Or you can use a plain moveable placement aligned by hand or by expressions, it doesn't matter how you create the placement.
 
 Reference placement is like a handle for pick-and-placing your latches. The most convenient place for this tutorial is center of the latch, at its root, right where the edge of the thing to be held by the latch touches it. You can have as many different reference placements as you like, for uses in different situations.
@@ -54,8 +54,8 @@ Draw an L shape for each occurence of the latch. Make sure to draw the L-shapes 
 
 5. Attach a single placement to the first L of the sketch.
 
-Use Attached Placement tool:
-[[icons-png/Lattice2_AttachablePlacement.png]]
+Use Attached Placement tool:<br>
+[[icons-png/Lattice2_AttachablePlacement.png]]<br>
 Attach the placement to the first L-shape of the sketch, the one which has Edge1 and Edge2.
 
 [[pdpattern-tutorial.files/05-attach-placement.png]]
@@ -73,7 +73,7 @@ If the array is missing some occurences, you probably attached the placement at 
 7. Lattice PartDesign Pattern
 
 Select latch body, reference placement, and the array (order of selection matters!).
-Apply Lattice PartDesign Pattern
+Apply Lattice PartDesign Pattern<br>
 [[icons-png/Lattice2_PDPattern.png]]
 
 [[pdpattern-tutorial.files/07-pdpattern.png]]
