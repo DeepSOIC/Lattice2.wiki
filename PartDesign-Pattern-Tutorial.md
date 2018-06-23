@@ -12,6 +12,8 @@ Complexity: intermediate
 
 Requires: FreeCAD v0.17 or later, Lattice2 add-on installed
 
+Finished project file: https://github.com/DeepSOIC/Lattice2/blob/master/ExampleProjects/pdpattern-body-tutorial.FCStd
+
 ## Overview
 
 We create an irregular array of latches in a PartDesign Body, with latch modeled as another body.
