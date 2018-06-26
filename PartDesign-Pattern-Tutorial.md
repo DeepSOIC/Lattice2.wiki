@@ -22,13 +22,13 @@ We create an irregular array of latches in a PartDesign Body, with latch modeled
 
 1. Model a latch
 
-Let's create a latch optimized for injection molding. It has a hole in base plate, to simplify the mold.
+Let's create a latch optimized for injection molding as a Body. It has a hole in base plate, to simplify the mold.
 
 [[pdpattern-tutorial.files/01-model-a-latch.png]]
 
 Do it however you like. But:
 * baseplate (not part of the latch) must be the first feature of the body
-* the pocket cutting the hole under the latch should have quite a margin for maximum versatility of the latch body.
+* the pocket cutting the hole under the latch should be deep enough for maximum versatility of the latch body.
 * do not use fillets, chamfers, thickness, drafts, and native PartDesign Patterns, as these are not supported by Lattice PartDesign Pattern yet.
 
 
@@ -36,21 +36,21 @@ Do it however you like. But:
 
 Use Attached Placement to create one:<br>
 [[icons-png/Lattice2_AttachablePlacement.png]]<br>
-Or you can use a plain moveable placement aligned by hand or by expressions, it doesn't matter how you create the placement.
+or you can use a plain movable placement aligned by hand or by expressions, it doesn't matter how you create the placement.
 
-Reference placement is like a handle for pick-and-placing your latches. The most convenient place for this tutorial is center of the latch, at its root, right where the edge of the thing to be held by the latch touches it. You can have as many different reference placements as you like, for uses in different situations.
+Reference placement is like a handle to pick-and-place your latches. The most convenient place for this tutorial is the center of the latch, at its root, right where the edge of the thing to be held by the latch touches it. You can have as many different reference placements as you like, for uses in different situations.
 
 [[pdpattern-tutorial.files/02-attach-ref-plm.png]]
 
-3. Model a part
+3. Model a body
 
 [[pdpattern-tutorial.files/03-model-a-part.png]]
 
-Use any PartDesign tools, no limitations now.
+Use any PartDesign tools, no limitations now. The body must be in the same document as the latch.
 
 4. Create a sketch for making an array of placements
 
-Draw an L shape for each occurence of the latch. Make sure to draw the L-shapes in a consistent direction and chirality 
+Draw an L shape for each occurrence of the latch. Make sure to draw the L-shapes in a consistent direction and chirality 
 (for example, start with line parallel to the latch, in CW direction, and finish with a line setting the direction of latch). 
 Use sketcher's Clone/Array tools to your advantage.
 
@@ -64,7 +64,7 @@ Attach the placement to the first L-shape of the sketch, the one which has Edge1
 
 [[pdpattern-tutorial.files/05-attach-placement.png]]
 
-You will likely have to fiddle with attachment offset angles to get the right orientation. Make sure the paper plane is placed so that if you pick the latch with its reference placement, and put it where you want, the reference placement whould then line up with the placement we are attaching now.
+You will likely have to fiddle with attachment offset angles to get the right orientation. Make sure the paper plane is placed so that if you pick the latch with its reference placement and put it where you want, the reference placement would then line up with the placement we are attaching now.
 
 6. Array an attached placement
 
@@ -72,11 +72,11 @@ Boom! Array.
 
 [[pdpattern-tutorial.files/06-subsequencing.png]]
 
-If the array is missing some occurences, you probably attached the placement at step 5 to non-first L shape. You can just change PlacementSubsequense's 'Cycle Mode' to `Periodic`.
+If the array is missing some occurrences, you probably attached the placement at step 5 to non-first L shape. You can just change PlacementSubsequense's 'Cycle Mode' to `Periodic`.
  
 7. Lattice PartDesign Pattern
 
-Select latch body, reference placement, and the array (order of selection matters!).
+Select latch body, reference placement, and the array in order.
 Apply Lattice PartDesign Pattern<br>
 [[icons-png/Lattice2_PDPattern.png]]
 
@@ -107,7 +107,7 @@ Lattice Pattern generally has the same restrictions as PartDesign Patterns do. H
 * Lattice Pattern can copy PD boolean feature, if it is not in `Common` mode
 * Lattice Pattern can copy features from other bodies, and whole bodies worth of features (as shown in this tutorial).
 
-Lattice Pattern has a few more properties that alter its behavior, not mentioned in this tutorial. It alows to invert signs of features, for example.
+Lattice Pattern has a few more properties that alter its behavior, not mentioned in this tutorial. It allows to invert signs of features, for example.
 
 Reference placements are required when using features from other bodies. Reference placement must be in the same body as the features to copy. Target placements must be in the active body.
 
