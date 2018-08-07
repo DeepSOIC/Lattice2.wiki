@@ -24,7 +24,7 @@
 -- [[Attached Placement|Feature AttachedPlacement]]<br>
 -- [[Array an attached Placement|Feature AttachedPlacementSubsequence]]<br>
 -- [[Linear Array|Feature LinearArray]]<br>
--- [[Polar Array|Feature PolarArray]]<br>
+-- [[Polar Array|Feature PolarArray2]]<br>
 -- [[Array From Shape|Feature ArrayFromShape]]<br>
 -- [[Invert placements|Feature Invert]]<br>
 -- [[Join Arrays|Feature JoinArrays]]<br>
