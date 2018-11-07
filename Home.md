@@ -50,7 +50,7 @@ The goal was to be able to have both Lattice v1 and v2 in a single FreeCAD insta
 * ParaSeries feature was added, which can create a series of parts by changing some parameter of the model.
 
 # Download/install
-# Download/install
+
 repository: https://github.com/DeepSOIC/Lattice2
 
 Lattice2 WB requires FreeCAD no less than v0.16.5155.
