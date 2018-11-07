@@ -84,7 +84,5 @@ If you have fixed a bug, or implemented a new feature you think suits the workbe
 Lattice workbench is licenced under LGPL V2, just like FreeCAD. For more info, see copying.lib file in the repository.
 
 # Status
-This version is in devlopment. Breaking changes can be introduced at any point. If you want to make a project with use of Lattice workbench, it is recommended to stick with Lattice v1.
-
-Lattice v1 is available here: https://github.com/DeepSOIC/Lattice
+Lattice2 is stable. New features and bugfixes may keep coming, but your projects shouldn't break because of that.
 
