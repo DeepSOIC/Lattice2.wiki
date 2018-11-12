@@ -20,7 +20,7 @@ As was noted before, a placement is a combination of translation and rotation. I
 
 placed_object = Translate(Rotate(original_object))
 
-To avoid writing tons of parenthesis, matematicians often use the notion of operators and products, so the above equation is written as:
+To avoid writing tons of parenthesis, mathematicians often use the notion of operators and products, so the above equation is written as:
 
 placed_object = Translation\*Rotation\*original_object
 
@@ -61,7 +61,7 @@ So, the marker shows local coordinate system inside the placement. The transform
 
 # Chaining placements, inverse placement
 
-Like translation and rotation parts of placements are just a chain of transformations, placements can be chained as well. And in that chaining, order is impotant.
+Like translation and rotation parts of placements are just a chain of transformations, placements can be chained as well. And in that chaining, order is important.
 
 However, there is one interesting case, where the order doesn't matter - with inverse placements.
 
@@ -69,7 +69,7 @@ What is an inverse placement? An inverse placement is a transformation that undo
 
 same_object = inverse_placement(placement(object))
 
-Inverse transformation of a placement is just another placement. However, inverse placement has an interesting property: it commutes with the original placement (it is a general property of any inverse transformation, btw). That is, we can apply int inverse placement fisrt, and still get no transformation in the end. That is,
+Inverse transformation of a placement is just another placement. However, inverse placement has an interesting property: it commutes with the original placement (it is a general property of any inverse transformation, btw). That is, we can apply int inverse placement first, and still get no transformation in the end. That is,
 
 same_object = placement(inverse_placement(object))
 
@@ -80,7 +80,7 @@ Here is a picture of how an inverse placement looks as a marker.
 
 Consider we've created a placement in FreeCAD. Now what? How does one use that placement to drive a placement of an object? Lattice workbench has two tools to apply placements: Lattice PopulateCopies, and Lattice PopulateChildren. 
 
-The first one, Lattice PopulateCopies, makes a copy (clone) of the object to be placed, transformed by the placement. If an array of placements is supplied, each of the placements is populated with a copy of the object, thansformed by the placement. The original object is hidden, which is a typical way many features of FreeCAD work.
+The first one, Lattice PopulateCopies, makes a copy (clone) of the object to be placed, transformed by the placement. If an array of placements is supplied, each of the placements is populated with a copy of the object, transformed by the placement. The original object is hidden, which is a typical way many features of FreeCAD work.
 
 The second one, PopulateChildren, is a bit smarter. It expects a compound to populate placements. It takes children of the compound, and populates the array with different children: child1 goes to placement1, child2 to placement2, and so on. This way, we can bend shapestrings to follow curved paths, for example.
 
