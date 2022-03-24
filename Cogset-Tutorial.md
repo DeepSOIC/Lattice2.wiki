@@ -47,7 +47,7 @@ Increase 'Radius' to a comfortable value, say 25 mm. The actual value doesn't ma
 
 [[cogset-tutorial.files/03 tooth profile.png]]
 
-Note how in this sketch, I used solver to figure out the gear radius from angle between teeth and chain pitch. You can of course use math for the radius instead…
+Note how in this sketch, I used solver to figure out the gear radius from angle between teeth and chain pitch. You can of course use math for the radius insteadâ€¦
 
 The blue circles represent chain rollers. Green outline is the tooth. Even though I used a lot of "bad" constraints that are prone to flipping, the sketch seems to be robust enough.
 
@@ -81,9 +81,9 @@ An error message will pop up, telling you that the new Paraseries object is disa
 
 9. Set up Paraseries object:
 
-- in 'ParameterRef' property, type in `Spreadsheet.n\_teeth`. That's the value on our project that we want to vary.
+- in 'ParameterRef' property, type in `Spreadsheet.n_teeth`. That's the value on our project that we want to vary. Do not use f(x) button, as that will set an expression to compute the reference string, instead of setting the actual reference.
 
-- in Values property, click the "…" button. And enter list of values, one value on a line. This is the list of teeth count for each sprocket of the cogset.
+- in Values property, click the "â€¦" button. And enter list of values, one value on a line. This is the list of teeth count for each sprocket of the cogset.
 
  [[cogset-tutorial.files/07 paraseries values.png]]
 
@@ -108,7 +108,7 @@ Set it up:
 11. Select Paraseries, LinearArray, and invoke Lattice2 "Populate with children: build array".
  [[icons-png/Lattice2_PopulateChildren_Array.png]]
 
-A warning will pop up,  that tries to tell you that we have more placements than cogs. That’s intentional, click Continue.
+A warning will pop up,  that tries to tell you that we have more placements than cogs. Thatâ€™s intentional, click Continue.
 
 [[cogset-tutorial.files/finished-project.png]]
 
