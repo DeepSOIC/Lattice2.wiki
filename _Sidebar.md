@@ -7,6 +7,8 @@
 
 [[Introduction to Lattice workbench]]
 
+[[Boolean operations on arrays, Compound structure]]
+
 #### Tutorials
 
 [[Basic Tutorial]]<br>
