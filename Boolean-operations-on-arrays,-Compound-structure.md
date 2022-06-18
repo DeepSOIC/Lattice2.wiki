@@ -1,5 +1,3 @@
-!! work in progress !!
-
 ## TLDR
 
 * Arrays of shapes are compounds.
@@ -53,6 +51,8 @@ That is, populate one array first, then apply Part Union, then populate the othe
 ### b) use Downgrade To Leaves
 
 That is, populate as you see fit. But before fusing it all together, apply Lattice2 Downgrade to Leaves. This will remove compound nesting, and make FreeCAD consider all intersections.
+
+[[compounds.files/downgrade-to-leaves.png]]
 
 ### c) build the full array of placements first
 
