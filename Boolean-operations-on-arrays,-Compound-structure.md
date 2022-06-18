@@ -27,9 +27,10 @@ When doing Part Boolean operations between compounds, FreeCAD assumes that shape
 This is done to save on computations.
 If they do actually intersect, the operation will likely either fail completely, or produce an invalid result.
 
-The easiest way to to test if there are invalid intersections within a (compound or not) shape is to use Part CheckGeometry with BOPCheck enabled.
+The easiest way to test if there are invalid intersections within a (compound or not) shape is to use Part CheckGeometry with BOPCheck enabled.
 
-Some of Part Booleans accept a single compound as an input, then this assumption is of course dropped. However, if it's a compound of compounds, the inner compounds are still assumed to not intersect each other.
+Some of Part Booleans accept a single compound as an input, then this assumption is of course dropped.
+However, if it's a compound of compounds, it is still assumed that shapes inside of each inner compound do not touch or intersect.
 This will cause problems when trying to fuse arrays made in several steps.
 
 For example, consider this 2d array of spheres, made by first making a 1d array of a sphere and then another 1d array of the array.
