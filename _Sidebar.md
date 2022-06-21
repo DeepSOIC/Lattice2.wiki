@@ -9,12 +9,17 @@
 
 [[Boolean operations on arrays, Compound structure]]
 
+[[Shape-driven arrays, Draft arrays in Lattice2|Shape-driven arrays]]
+
+[["Subsequencing" (sublink iteration, TopoSeries)|Subsequencing]]
+
 #### Tutorials
 
-[[Basic Tutorial]]<br>
-[[Lattice2 in PartDesign tutorial|PartDesign Pattern Tutorial]]<br>
-[[Intermediate tutorial: a cogset for bike|Cogset Tutorial]]
++ [[Basic Tutorial]]
 
++ [[Lattice2 in PartDesign tutorial|PartDesign Pattern Tutorial]]
+
++ [[Intermediate tutorial: a cogset for bike|Cogset Tutorial]]
 
 #### Feature documentation
 
