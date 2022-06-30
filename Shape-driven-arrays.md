@@ -32,4 +32,13 @@ Or if you need it to be more parametric, or there are a little to many to select
 [[Lattice2 Array From Shape: inertial axis system|Feature ArrayFromShape]] is a good starting point. 
 This will compute tensors of inertia for each child of the compound, and build coordinate systems based on principal axes (a CS where the tensor is diagonal).
 
-If that is not good enough, 
+If that is not good enough, [[Array an attached placement|Feature AttachedPlacement]] with [[Array an attached placement]] can provide a more granular way of generating the array. 
+The basic way is to make a placement attached to the first extracted element, and [[Array an attached placement]] will repeat it over all the elements.
+See [[Subsequencing]] for more details on that.
+
+3. Use the array to your advantage
+
+For example, populate it with cylinders and do a boolean cut, to make a countersink.
+
+A nice example of this technique is placing objects on faces of geodesic domes.
+The workflow is something like Downgrade to Faces -> Compound Filter -> attached placement -> array an attached placement -> populate.
