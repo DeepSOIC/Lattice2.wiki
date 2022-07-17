@@ -2,7 +2,7 @@
 
 PolarArray feature makes a polar array of placements (circular arrangement).
 The placements wrap around local Z axis, as defined by array's Placement.
-Array is attachable.
+PolarArray is attachable.
 
 [[feat-polararray2.files/polar-array-v2.png]]
 
@@ -62,7 +62,7 @@ Sets how to use arc the array is supported by.
 (this is a brief overview; click the title for more info)
 
 Values are angles measured around array axis (local Z axis of array's own Placement), where to put the placements.
-Angles are measured from the direction automatially constucted to be berpendicular to the axis of the array.
+Angles are measured from the direction automatially constucted to be perpendicular to the axis of the array.
 The direction tends to be along Z axis, or along X axis if Z axis is colinear to array axis.
 
 Values can be typed in directly, sourced from a spreadsheed, or (default) generated in-place.
@@ -71,7 +71,7 @@ The source is chosen with ValuesSource property.
 Generator is set up with its own set of properties, the most important of them are Count, SpanStart, SpanEnd, Step. 
 Since these four are interrelated, those which can be edited and those computed are set up with GeneratorMode property:
 * SpanN: fit Count placements into SpanStart-SpanEnd angle interval. Step is computed (read-only).
-* StepN (default): make Count placements spaced by an angle of Step, starting from SpanStart. SpanEnd is computed (read-only).
+* StepN: make Count placements spaced by an angle of Step, starting from SpanStart. SpanEnd is computed (read-only).
 * SpanStep: fill SpanStart-SpanEnd interval with placements spaced by Step. Count is computed (read-only).
 * Random: put Count placements into SpanStart-SpanEnd angle interval, randomly. Step is ignored.
 
