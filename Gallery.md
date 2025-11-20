@@ -1,7 +1,7 @@
 This is a gallery of screenshots of models made with help of Lattice workbench. They are here to highlight some capabilities of the workbench.
 
 ## Pi tower
-[[gallery/pi tower.png]]
+![Pi tower](gallery/pi%20tower.png)
 
 Lattice can use array of placements to arrange sets of strings. 
 
@@ -11,7 +11,7 @@ Features used:
 * [[Shape String|Feature ShapeString]] to generate the letters and populate them to the array.
 
 ## Circular hole pattern
-[[gallery/paraseries-expression.png]]
+![Circular hole pattern](gallery/paraseries-expression.png)
 This kind of arrangement is common to be found on various grilles.
 
 Features used:
@@ -20,7 +20,7 @@ Features used:
 * [[ParaSeries|Feature ParaSeries]] for generating a set of circular arrays by varying parameters of the single polar array feature.
 
 ## Exploding: enumerating faces
-[[gallery/bad-compsolid-exploded-faces.png]]
+![explode](gallery/bad-compsolid-exploded-faces.png)
 This was used to demonstrate an unsuccessful creation of a CompSolid in FreeCAD.
 
 Features used:
@@ -41,7 +41,7 @@ Tutorial:
 7. for the last Populate, change 'draw mode' to `shaded`, and transparency to something high.
 
 ## Bounding boxes
-[[gallery/boundboxes.png]]
+![bounding-boxes](gallery/boundboxes.png)
 Bounding boxes are useful to get robust links for attaching sketches. Note that even though they are displayed in wireframe mode by default, they are solids.
 
 Features used:
@@ -51,16 +51,16 @@ Features used:
 
 
 ## Analysis tools
-[[gallery/involute-probing.png]]
-[[gallery/sublink-feature.png]]
+![](gallery/involute-probing.png)
+![](gallery/sublink-feature.png)
 There is a tool for quick info on compounding structure of objects (Lattice uses compounds heavily, but the structure is not exposed by FreeCAD, so this tool is provided). There is another tool for reading off various parameters of shapes. The tool creates a document object listing these parameters, so that they can be used in expressions.
 
 
 ## More...
 
-[[gallery/worm-cutter-done.png]]
-[[gallery/christmas-tree v3.png]]
-[[gallery/lattice-openwires.png]]
-[[gallery/skyscraper generator.png]]
-[[gallery/placement_interpolator_fixed.png]]
+[](gallery/worm-cutter-done.png)
+![](gallery/christmas-tree%20v3.png)
+![](gallery/lattice-openwires.png)
+![](gallery/skyscraper generator.png)
+![](gallery/placement_interpolator_fixed.png)
 
