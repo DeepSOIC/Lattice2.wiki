@@ -48,6 +48,7 @@
 -- [[Make Compound|Feature MakeCompound]]<br>
 -- [[Compound Filter|Feature CompoundFilter]]<br>
 -- [[Fuse Compound|Feature FuseCompound]]<br>
+-- [[Multi cut|Feature MultiCut]]<br>
 -- [[Bounding Box|Feature BoundBox]]<br>
 -- [[Shape String|Feature ShapeString]]<br>
 -- [[ParaSeries|Feature ParaSeries]]<br>

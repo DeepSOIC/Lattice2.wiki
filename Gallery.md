@@ -10,6 +10,7 @@ Features used:
 * [[Downgrade|Feature Downgrade]] to obtain the vertices
 * [[Attached Placement|Feature-AttachedPlacement]]
 * [[Array an attached Placement|Feature AttachedPlacementSubsequence]]
+* [[Multi cut|Feature MultiCut]] to cut the holes in the frame
 
 ## Pi tower
 ![Pi tower](gallery/pi%20tower.png)
