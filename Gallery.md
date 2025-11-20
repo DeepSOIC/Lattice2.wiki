@@ -1,5 +1,16 @@
 This is a gallery of screenshots of models made with help of Lattice workbench. They are here to highlight some capabilities of the workbench.
 
+## Geodesic-dome array
+![](gallery/geodesic-array.png)
+
+Array built on vertices of a geodesic dome (from [Pyramids and Polyhedronms add-on](https://github.com/eddyverl/FreeCAD-Pyramids-and-Polyhedrons))
+
+Features used:
+
+* [[Downgrade|Feature Downgrade]] to obtain the vertices
+* [[Attached Placement|Feature-AttachedPlacement]]
+* [[Array an attached Placement|Feature AttachedPlacementSubsequence]]
+
 ## Pi tower
 ![Pi tower](gallery/pi%20tower.png)
 
