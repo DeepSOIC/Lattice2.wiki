@@ -66,6 +66,8 @@ Attach the placement to the first L-shape of the sketch, the one which has Edge1
 
 You will likely have to fiddle with attachment offset angles to get the right orientation. Make sure the paper plane is placed so that if you pick the latch with its reference placement and put it where you want, the reference placement would then line up with the placement we are attaching now.
 
+Note: In FreeCAD 1.0 and above, you must select the Attach Placement tool **before** selecting the sketch line otherwise you'll get an error in the next step. See this discussion for details: https://github.com/DeepSOIC/Lattice2/discussions/148
+
 6. Array an attached placement
 
 Boom! Array.
